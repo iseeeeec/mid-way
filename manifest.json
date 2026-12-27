@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "the midway",
+    "version": "0.1.1011",
+    "permissions": ["storage"],
+    "action": { "default_popup": "popup.html" },
+    "browser_specific_settings":{
+                      "gecko":{
+                                "id":"elsonono-isaaaaac@exe"
+                            }
+                      },
+        "content_scripts": [
+        {
+            "matches": ["https://www.youtube.com/*"],
+                "js": ["hotkey.js"]
+
+        },
+        {
+            "matches": ["https://lichess.org/*"],
+            "js": ["lichess.js"]
+
+        }]
+}

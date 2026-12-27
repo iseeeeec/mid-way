@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/styling-the-sheet.css">
+
+    <title>the chess PPs sheet table: Statistics for the games and what you shuold to play form PPs</title>
+</head>
+<body>
+  <div>
+    <p>
+           <p>rules:</p> 
+           <p>the Ls = 20 PP</p> 
+           <p>the Ds = 10 PP</p> 
+           <p>after you hit 100 PP evey 10 = 1 game in lichess</p> 
+           <p>if you didnt complete them in the end of :
+               <p>Month :it turn to more games and punchement</p>   
+               <p>Weak  :it turn to next weak pps but it force you to do something></p>
+         </p> 
+
+    </p>
+</div>
+
+<input type="number" min="0" id="Days"    placeholder="Days">
+<input type="number" min="5" id="games"   placeholder="games">
+<input type="number" min="0" id="Losses"  placeholder="Losses">
+<input type="number" min="0" id="Draws"   placeholder="Draws">
+<input type="number" min="0" id="Wins"    placeholder="Wins">
+<button id="button-add">Add</button>
+<button id="button-remove-all">Remove all</button>
+
+
+<input type="number" min="0" id="pick-day"   placeholder="pick day">
+<button id="button-change">Seach/Change</button>
+<button id="button-remove">Remove</button>
+    <tr>
+    <tr>
+
+  <div  class="table-wrap">
+    <table>
+    <tr>
+        <th>Days</th>
+        <th>games</th>
+        <th>Losses</th>
+        <th>Draws</th>
+        <th>Wins</th>
+        <th>P.Ps</th>
+        <th>lichess Ps</th>
+
+    </tr>
+<tbody id="rows"></tbody>
+
+</table>
+
+</div>
+<script  src="table.js"></script>
+</body>
+</html>

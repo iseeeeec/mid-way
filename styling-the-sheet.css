@@ -1,0 +1,14 @@
+.table-wrap {
+     max-width: 500px; overflow-x: auto;
+      }
+table {
+     width: 100%; border-collapse: collapse; }
+       th, td { border: 1px solid #ccc; padding: 8px; }
+       input{
+        width: 50px;
+       }
+input::placeholder, 
+textarea::placeholder {
+          color: black;
+        opacity: 10;
+        }
