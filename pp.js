@@ -6,6 +6,7 @@ const button = document.querySelector(".c_done");
 const result = document.querySelector(".result");
 const leftpuzzel = document.querySelector(".left");
 
+const box = document.createElement("div");
 
 let Target ;
 function puzzel_claculation() {
@@ -28,6 +29,15 @@ chrome.storage.local.get(["wins", "losses", "puzzels_games", "startTotal",], (da
                     }
 });
 
+box.textContent  = `your pp: ${puzzels_games}`;
+box.style.position = "fixed";   // stays while you scroll
+box.style.top = "10px";
+box.style.right = "10px";
+box.style.zIndex = "999999";    // above the page
+box.style.background = "black";
+box.style.color = "white";
+box.style.padding = "8px";
 
+document.body.append(box);
 
 button.addEventListener("click", puzzel_claculation);

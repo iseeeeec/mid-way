@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="/styling-the-sheet.css">
 
+        <!-- <link rel="stylesheet" href="/style.css"> -->
+
+
     <title>the chess PPs sheet table: Statistics for the games and what you shuold to play form PPs</title>
 </head>
 <body>
@@ -16,9 +19,16 @@
            <p>after you hit 100 PP evey 10 = 1 game in lichess</p> 
            <p>if you didnt complete them in the end of :
                <p>Month :it turn to more games and punchement</p>   
-               <p>Weak  :it turn to next weak pps but it force you to do something></p>
-         </p> 
-
+               <p>Weak  :it turn to next weak pps but it force you to do something</p>
+        </p>
+                            <p>create back up/restore data: </p> 
+                <button id="btt-backup">
+                    Backup                   
+               </button>
+               <input type="file" id="restore-file" accept=".json">
+                <!-- <button id="btt-restore">
+                    Restore                   
+               </button> -->
     </p>
 </div>
 
@@ -49,11 +59,11 @@
         <th>lichess Ps</th>
 
     </tr>
-<tbody id="rows"></tbody>
+<tbody id="rows1"></tbody>
 
 </table>
 
 </div>
-<script  src="table.js"></script>
+<script  src="table_days.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
-let save_butten = false;         
  console.log('whatch out👀...the master of all extensions is here sprite you leges and fly 🪽 free or stay and have my babey -> ');
   console.log('1)the hotkey is here');
+let save_butten = false;         
 
 function the_hotkey(event) {
     //   console.log("you press "+ event.key );// to see what key is it 

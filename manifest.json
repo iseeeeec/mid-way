@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "the midway",
-    "version": "0.1.1011",
+    "version": "0.1.172",
     "permissions": ["storage"],
     "action": { "default_popup": "popup.html" },
     "browser_specific_settings":{
@@ -12,12 +12,18 @@
         "content_scripts": [
         {
             "matches": ["https://www.youtube.com/*"],
-                "js": ["hotkey.js"]
+                "js": ["hotkey.js","overlay.js"]
 
         },
         {
             "matches": ["https://lichess.org/*"],
+            "js": ["lichess.js","overlay.js"]
+
+        },
+        {
+            "matches": ["https://www.chess.com/*"],
             "js": ["lichess.js"]
 
-        }]
+        }
+    ]
 }
